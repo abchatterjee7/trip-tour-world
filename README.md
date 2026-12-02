@@ -170,7 +170,7 @@ itinerary → ⏸ human_approval ──approved──► final_agent → END
 4. **Restart safety:** if the process was restarted (or the host slept) the in-memory checkpoint is gone. `TripService.recover(...)`
    rebuilds the state from the NeonDB snapshot and runs the remaining nodes directly, so approvals are never lost.
 
-### Observability (LangSmith)
+### Observability (Used LangSmith)
 LangSmith has no official Java SDK, so `LangSmithTracer` speaks its REST API (`POST /runs/batch`) and records the same tree the
 Python SDK would: **trip → node → `groq.chat` / `aviationstack` / `openweather` / `tavily`**, with token usage and `thread_id`
 metadata (use LangSmith's *Threads* view). It is async and best-effort: a LangSmith outage never fails a trip.
