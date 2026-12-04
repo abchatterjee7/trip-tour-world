@@ -30,9 +30,17 @@ and shipped as a **Docker** image you can deploy on Render, Hostinger or any con
 
 ## 🧱 Tech stack
 
-Java 21 (virtual threads) · Spring Boot **4.0.9** (MVC, Security, Actuator, Validation) · **LangGraph4j 1.8.25** ·
-Groq (OpenAI-compatible API, `openai/gpt-oss-20b`) · NeonDB / PostgreSQL · LangSmith · AviationStack · OpenWeather · Tavily ·
-Docker · JUnit 5.
+- Java 21 (virtual threads) 
+- Spring Boot **4.0.9** (MVC, Security, Actuator, Validation) 
+- LangGraph4j **1.8.25**
+- Groq (OpenAI-compatible API, `openai/gpt-oss-20b`) 
+- NeonDB / PostgreSQL 
+- LangSmith 
+- AviationStack 
+- OpenWeather 
+- Tavily
+- Docker 
+- JUnit 5
 
 ## 🗂️ Project structure
 
