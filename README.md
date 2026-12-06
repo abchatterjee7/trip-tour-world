@@ -71,7 +71,7 @@ src/test/java/       unit + integration tests (fake LLM, fake HTTP server, real 
 ## 🚀 How to Quick start
 
 ### Prerequisites
-* **JDK 21** and **Maven 3.9+** (or use just Docker)
+* **JDK 21** and **Maven 3.9+** (or just use Docker)
 * Free API keys (only **Groq** is strictly required):
 
 | Service | Why | Get it |
