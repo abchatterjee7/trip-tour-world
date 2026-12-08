@@ -171,7 +171,7 @@ itinerary → ⏸ human_approval ──approved──► final_agent → END
 * **Tools instead of MCP** — the original used MCP servers; here each tool is a small typed REST client (`FlightTool`, `WeatherTool`,
   `WebSearchTool`) with explicit timeouts and graceful fallbacks, which is simpler to run in a single container.
 
-### How human-in-the-loop works
+### How does the human-in-the-loop works
 1. The graph is compiled with `interruptBefore("human_approval")` and a `MemorySaver` checkpointer, so after the itinerary agent the run **pauses**.
 2. `TripService` stores the status `AWAITING_APPROVAL` and snapshots the state in NeonDB.
 3. `POST /review` writes `approved` / `human_feedback` into the checkpointed state (`updateState`) and resumes with `GraphInput.resume()`.
