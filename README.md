@@ -99,7 +99,8 @@ mvn spring-boot:run
 # or build a jar
 mvn clean package && java -jar target/trip-tour-world.jar
 ```
-Open **http://localhost:8080**. Health check: http://localhost:8080/api/health
+Open **http://localhost:8080** </br>
+Health check: http://localhost:8080/api/health
 
 ### 2b) Run with Docker
 ```bash
