@@ -68,7 +68,7 @@ src/test/java/       unit + integration tests (fake LLM, fake HTTP server, real 
 
 ---
 
-## 🚀 How to Quick start the project
+## 🚀 Quick start the project
 
 ### Prerequisites
 * **JDK 21** and **Maven 3.9+** (or just use Docker)
