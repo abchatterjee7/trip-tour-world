@@ -191,7 +191,7 @@ Enable with `LANGSMITH_TRACING="true"` + a real `LANGSMITH_API_KEY`; project nam
   User text is also wrapped in `<user_request>` tags in every prompt and treated as data.
 * **Output** — redacts API keys, DB URLs, e-mails, card numbers and long phone numbers; guarantees the "verify before booking" disclaimer.
 
-### Evals
+### The Evals
 `POST /api/evals/run` executes labelled cases from `src/main/resources/evals/cases.json`:
 
 | Suite | Checks |
