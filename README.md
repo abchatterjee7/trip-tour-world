@@ -230,7 +230,7 @@ keys never included in error messages, container runs as a non-root user.
 
 ---
 
-## ☁️ Project Deployment
+## ☁️ The Project Deployment
 
 ## Run using IDE or Docker at Localhost, then open browser (http://localhost:8080/)
 
